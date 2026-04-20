@@ -1,0 +1,21 @@
+# Core Deep Learning
+torch>=2.0.0
+torchvision
+torchaudio
+
+# Hugging Face Ecosystem (Cực kỳ cần thiết cho VLM/LLM)
+transformers>=4.30.0
+datasets
+accelerate
+
+# Data Processing & Math
+numpy
+pandas
+
+# Visualization & Logging
+matplotlib
+tqdm
+
+# Jupyter Environment (Để test code nháp)
+jupyterlab
+ipywidgets
